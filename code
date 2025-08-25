@@ -1,0 +1,13 @@
+file = open("input.txt", "r")
+data = file.read()
+print(data)
+file = open("input.txt", "w+")  # write + read
+file.write("This is fun\n")
+file.write("This is stressful\n")
+file.write("This is exhausting\n")
+
+file.seek(0)  # Move the cursor back to the beginning before reading
+data = file.read()
+print(data)
+
+file.close()
